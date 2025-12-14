@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Kursach:jar">
+    <output-path>D:/рзсп</output-path>
+    <root id="archive" name="Kursach.jar">
+      <element id="module-output" name="Kursach" />
+    </root>
+  </artifact>
+</component>
